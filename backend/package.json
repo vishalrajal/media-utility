@@ -1,0 +1,29 @@
+{
+  "name": "mediaconvert-pro-backend",
+  "version": "1.0.0",
+  "description": "Backend server for MediaConvert Pro - Media conversion and compression API",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "ffmpeg",
+    "media",
+    "conversion",
+    "compression"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "fluent-ffmpeg": "^2.1.2",
+    "multer": "^1.4.5-lts.1",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "uuid": "^9.0.1",
+    "sharp": "^0.33.0"
+  }
+}
+
